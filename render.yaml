@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: sahil-mods-whatsapp-bot
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: WHATSAPP_TOKEN
+        sync: false
+      - key: PHONE_NUMBER_ID
+        sync: false
+      - key: VERIFY_TOKEN
+        sync: false
+      - key: OWNER_NAME
+        value: SAHIL MODS
+      - key: DOWNLOAD_LINK
+        sync: false
+      - key: BIO_LINK
+        sync: false

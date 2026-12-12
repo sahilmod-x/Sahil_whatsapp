@@ -1,0 +1,1 @@
+{"description":"SAHIL MODS WhatsApp auto-reply bot (official WhatsApp Business Cloud API)","engines":{"node":">=18"},"main":"server.js","name":"sahil-mods-whatsapp-bot","scripts":{"start":"node server.js"},"version":"1.0.0"}
